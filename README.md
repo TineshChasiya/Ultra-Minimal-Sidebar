@@ -16,9 +16,7 @@ A modern and responsive **Ultra Minimal Expandable Sidebar** built using **HTML5
 
 > Add a screenshot here
 
-```
 ![Ultra Minimal Sidebar](preview.png)
-```
 
 ## 📁 Project Structure
 
